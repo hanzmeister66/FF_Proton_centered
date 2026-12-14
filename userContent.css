@@ -1,0 +1,42 @@
+/* ==========================================
+ *  FIREFOX NOVA – OLD LAYOUT
+ *  ========================================== */
+
+@-moz-document url("about:newtab"), url("about:home") {
+
+    /* Main container spanning the full height of the window */
+    .container.nova-enabled {
+        height: calc(100vh - 23px) !important;
+        min-height: calc(100vh - 23px) !important;
+
+        /* Vertical Alignment of Grid Content */
+        align-content: center !important;
+    }
+
+    /* Logo in the center */
+    .nova-enabled .sidebar-inline-start {
+        grid-column: 2 !important;
+    }
+
+    .nova-enabled .logo-and-wordmark-wrapper {
+        display: flex !important;
+        justify-content: center !important;
+        align-items: center !important;
+    }
+
+    /* Search */
+    .nova-enabled .search-wrapper {
+        grid-column: 2 !important;
+    }
+
+    /* Shortcuts */
+    .nova-enabled .top-sites-list-wrapper {
+        grid-column: 1 / -1 !important;
+        justify-self: center !important;
+    }
+
+    .nova-enabled .top-sites-list {
+        justify-content: center !important;
+    }
+
+}

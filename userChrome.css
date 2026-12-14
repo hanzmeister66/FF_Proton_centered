@@ -1,0 +1,33 @@
+/* Reducing the total height of tabs and the tab bar */
+:root {
+    --tab-min-height: 30px !important;
+}
+
+#TabsToolbar {
+min-height: 30px !important;
+}
+
+/* Slightly rounded top corners of the tabs (8px) and sharp bottom corners */
+.tab-background {
+    border-radius: 8px !important;
+    margin-block: 3px !important;
+    min-height: 24px !important;
+}
+
+/* A slight spacing between individual tabs */
+.tabbrowser-tab {
+    padding-inline: 2px !important;
+    min-height: 30px !important;
+}
+
+/* Aligning the container row to the top edge of the tab */
+.tab-context-line {
+    border-radius: 8px 8px 0px 0px !important;
+    margin-inline: 4px !important;
+}
+
+/* Restoring the font size and normal font weight for tabs */
+.tab-label {
+    font-size: 12px !important;
+    font-weight: 400 !important;
+}

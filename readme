@@ -1,0 +1,7 @@
+In Firefox use adress about:support
+Find "Profile folder" and click to "Open"
+In this folder create a new folder "chrome"
+Open "chrome" folder and insert the CSS files there
+Restart Firefox and enjoy!
+
+Created by Hanzmeister
